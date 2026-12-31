@@ -1,0 +1,61 @@
+/* Design tokens — Handcrafted Keepsake Palette
+   Deep burgundy · Dusty rose · Soft blush · Warm ivory · Antique gold · Chocolate brown · Vintage parchment */
+:root {
+  /* Requested Core Palette */
+  --burgundy: #481C2D;
+  --burgundy-deep: #2D101C;
+  --burgundy-mid: #5E253B;
+  --dusty-rose: #C87991;
+  --dusty-rose-deep: #A65872;
+  --blush: #F4D7DD;
+  --blush-soft: #FAECEF;
+  --ivory: #FFF7E9;
+  --ivory-soft: #FFFBF3;
+  --antique-gold: #D5AF72;
+  --champagne: #D5AF72;
+  --champagne-light: #EFE0BF;
+  --champagne-deep: #A98349;
+  --chocolate: #4B302C;
+  --chocolate-soft: #6D4E47;
+  --parchment: #F1DFC0;
+  --parchment-light: #F7EBDA;
+  --parchment-edge: #DFC7A0;
+
+  /* Compatible Semantic Aliases */
+  --linen: #F5E9D6;
+  --wine: #5C2438;
+  --wine-deep: #481C2D;
+  --wine-night: #250D17;
+
+  /* Ink & Neutrals */
+  --ink: #4B302C;
+  --ink-soft: #6B4B44;
+  --ink-muted: #8A6A62;
+  --ink-faint: #AE9189;
+  --hairline: rgba(72, 28, 45, 0.14);
+  --hairline-gold: rgba(213, 175, 114, 0.45);
+  --error-rose: #B44858;
+  --error-bg: rgba(180, 72, 88, 0.08);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', 'Segoe Script', cursive;
+
+  /* Shadows */
+  --shadow-soft: 0 12px 34px rgba(72, 28, 45, 0.07), 0 2px 8px rgba(72, 28, 45, 0.04);
+  --shadow-elevated: 0 24px 62px rgba(72, 28, 45, 0.13), 0 6px 18px rgba(72, 28, 45, 0.07);
+  --shadow-polaroid: 0 18px 42px rgba(72, 28, 45, 0.12), 0 4px 12px rgba(72, 28, 45, 0.06);
+  --shadow-polaroid-hover: 0 26px 56px rgba(72, 28, 45, 0.16), 0 8px 20px rgba(72, 28, 45, 0.08);
+  --shadow-gold-glow: 0 0 42px rgba(213, 175, 114, 0.36);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+}
